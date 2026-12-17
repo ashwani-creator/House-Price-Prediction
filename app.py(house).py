@@ -586,13 +586,17 @@ except Exception as e:
 # ---------------------------------------------------------
 # FOOTER
 # ---------------------------------------------------------
+
+# FOOTER
 st.markdown(
     """
     <div class="footer">
-        MAISON &nbsp;·&nbsp; HOUSE PRICE INTELLIGENCE<br>
+        MAISON · HOUSE PRICE INTELLIGENCE<br>
+        Developed by <strong>Ashwani Kumari Singh</strong><br>
         Built with Python, Streamlit and Random Forest Regression
     </div>
     """,
     unsafe_allow_html=True,
 )
+
 
