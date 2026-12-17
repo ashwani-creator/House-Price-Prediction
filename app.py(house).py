@@ -399,6 +399,38 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
+# ---------------------------------------------------------
+# PROPERTY SHOWCASE
+# ---------------------------------------------------------
+
+image_col, text_col = st.columns([1.1, 1])
+
+with image_col:
+    st.image(
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9"
+        "?auto=format&fit=crop&w=1200&q=85",
+        use_container_width=True
+    )
+
+with text_col:
+    st.markdown(
+        '<div class="section-kicker">Your next address</div>'
+        '<div class="section-title">Every property has a story.</div>'
+        '<div class="section-copy">'
+        'Explore the property characteristics and discover '
+        'a machine-learning-based price estimate.'
+        '</div>',
+        unsafe_allow_html=True
+    )
+
+st.write("")
+
+
+# ---------------------------------------------------------
+# MAIN APPLICATION
+# ---------------------------------------------------------
+try:
+
 
 # ---------------------------------------------------------
 # MAIN APPLICATION
